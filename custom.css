@@ -1,0 +1,46 @@
+:root {
+    --veiltail-navy: #252e51;
+    --action-orange: #f26532;
+    --clean-white: #FFFFFF;
+    --light-gray: #F5F5F7;
+}
+
+/* Apply custom colors */
+
+body {
+    color: var(--veiltail-navy);
+}
+
+.btn-primary {
+    background-color: var(--action-orange);
+    border-color: var(--action-orange);
+}
+
+.btn-primary:hover {
+    background-color: #d9531e; /* A darker shade of orange for hover */
+    border-color: #d9531e;
+}
+
+.btn-secondary {
+    background-color: var(--veiltail-navy);
+    border-color: var(--veiltail-navy);
+    color: var(--clean-white);
+}
+
+.btn-secondary:hover {
+    background-color: #1a2035; /* A darker shade of navy for hover */
+    border-color: #1a2035;
+    color: var(--clean-white);
+}
+
+.navbar-light .navbar-brand, .navbar-light .nav-link {
+    color: var(--veiltail-navy) !important;
+}
+
+.text-primary {
+    color: var(--action-orange) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--veiltail-navy);
+}
